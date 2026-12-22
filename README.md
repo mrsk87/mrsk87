@@ -13,3 +13,6 @@ Software engineer.
 
 **[nutriRecipe](https://github.com/mrsk87/nutriRecipe)** &nbsp;Recipes from the ingredients you have at home<br>
 <sub>Vue, Node.js, Express, LLM</sub>
+
+**[req2dom](https://github.com/mrsk87/req2dom)** &nbsp;Class diagrams from written requirements<br>
+<sub>Python, FastAPI, spaCy, Ollama, Vue</sub>
