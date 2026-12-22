@@ -1,11 +1,15 @@
 Software engineer.
 
-**Side projects**
+### Side projects
 
-[Keepmate](https://keepmate.fit): plan workouts and train with others. Next.js, TypeScript, PostgreSQL
+**[Keepmate](https://keepmate.fit)** &nbsp;Plan workouts and train with others<br>
+<sub>Next.js, TypeScript, PostgreSQL</sub>
 
-[quizWho](https://quizwho.onrender.com): multiplayer quiz. Vue, Node.js, Socket.IO, MongoDB
+**[quizWho](https://quizwho.onrender.com)** &nbsp;Multiplayer quiz<br>
+<sub>Vue, Node.js, Socket.IO, MongoDB</sub>
 
-[athleteMotion](https://github.com/mrsk87/athleteMotion): bike fitting from a camera or video. Python, FastAPI, MediaPipe, Vue
+**[athleteMotion](https://github.com/mrsk87/athleteMotion)** &nbsp;Bike fitting from a camera or video<br>
+<sub>Python, FastAPI, MediaPipe, Vue</sub>
 
-[nutriRecipe](https://github.com/mrsk87/nutriRecipe): recipes from the ingredients you have at home. Vue, Node.js, Express, LLM
+**[nutriRecipe](https://github.com/mrsk87/nutriRecipe)** &nbsp;Recipes from the ingredients you have at home<br>
+<sub>Vue, Node.js, Express, LLM</sub>
