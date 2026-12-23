@@ -1,12 +1,40 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/title-dark.svg"><img src="cards/title-light.svg" width="384" alt="Software engineer"></picture>
+### Software engineer
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/line-dark.svg"><img src="cards/line-light.svg" width="100%" height="20" alt=""></picture>
-
-<p>
-  <a href="https://keepmate.fit" title="Open keepmate.fit"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/keepmate-dark.svg"><img src="cards/keepmate-light.svg" width="384" alt="Keepmate: Platform for sports events: create a workout with its route, invite people and chat in the group. With optional personal trainers and nutritionists. Next.js, TypeScript, PostgreSQL"></picture></a>
-  <a href="https://quizwho.onrender.com" title="Open quizwho.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/quizwho-dark.svg"><img src="cards/quizwho-light.svg" width="384" alt="quizWho: Real-time multiplayer quiz, on phones, on a TV or remotely. Over 17,000 questions in 16 genres, room chat, scoreboard and quizzes made with AI. Vue, Node.js, Socket.IO, MongoDB"></picture></a>
-  <a href="https://github.com/mrsk87/athleteMotion" title="Open athleteMotion on GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/athletemotion-dark.svg"><img src="cards/athletemotion-light.svg" width="384" alt="athleteMotion: Bike fitting from a camera, a video or photos. Finds the rider's joints, measures the angles, suggests adjustments to the bike and creates a PDF report. Python, FastAPI, MediaPipe, Vue"></picture></a>
-  <a href="https://github.com/mrsk87/nutriRecipe" title="Open nutriRecipe on GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nutrirecipe-dark.svg"><img src="cards/nutrirecipe-light.svg" width="384" alt="nutriRecipe: Chatbot that finds real recipes for what you have at home, adapts them to your quantities and answers questions about substitutions and nutrition. Vue, Node.js, Express, LLM"></picture></a>
-  <a href="https://github.com/mrsk87/req2dom" title="Open req2dom on GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/req2dom-dark.svg"><img src="cards/req2dom-light.svg" width="384" alt="req2dom: Turns software requirements written in Portuguese into class diagrams, using language rules or an LLM. Exports to draw.io and PlantUML. Python, FastAPI, spaCy, Ollama, Vue"></picture></a>
-  <a href="https://britalhe.onrender.com" title="Open britalhe.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/brita-dark.svg"><img src="cards/brita-light.svg" width="384" alt="Brita: Multiplayer 2D platform race in the browser. Jump, push your friends and outrun the wave, on phones, on a computer or with the TV as the big screen. Node.js, WebSocket, Canvas, MongoDB"></picture></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://keepmate.fit">Keepmate</a></h3>
+      <p>Platform for sports events: create a workout with its route, invite people and chat in the group. With optional personal trainers and nutritionists.</p>
+      <p><sub>Next.js, TypeScript, PostgreSQL</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://quizwho.onrender.com">quizWho</a></h3>
+      <p>Real-time multiplayer quiz, on phones, on a TV or remotely. Over 17,000 questions in 16 genres, room chat, scoreboard and quizzes made with AI.</p>
+      <p><sub>Vue, Node.js, Socket.IO, MongoDB</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mrsk87/athleteMotion">athleteMotion</a></h3>
+      <p>Bike fitting from a camera, a video or photos. Finds the rider's joints, measures the angles, suggests adjustments to the bike and creates a PDF report.</p>
+      <p><sub>Python, FastAPI, MediaPipe, Vue</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mrsk87/nutriRecipe">nutriRecipe</a></h3>
+      <p>Chatbot that finds real recipes for what you have at home, adapts them to your quantities and answers questions about substitutions and nutrition.</p>
+      <p><sub>Vue, Node.js, Express, LLM</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mrsk87/req2dom">req2dom</a></h3>
+      <p>Turns software requirements written in Portuguese into class diagrams, using language rules or an LLM. Exports to draw.io and PlantUML.</p>
+      <p><sub>Python, FastAPI, spaCy, Ollama, Vue</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://britalhe.onrender.com">Brita</a></h3>
+      <p>Multiplayer 2D platform race in the browser. Jump, push your friends and outrun the wave, on phones, on a computer or with the TV as the big screen.</p>
+      <p><sub>Node.js, WebSocket, Canvas, MongoDB</sub></p>
+    </td>
+  </tr>
+</table>
